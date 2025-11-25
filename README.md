@@ -23,6 +23,8 @@ A responsive and modern telemedicine platform landing page built with React, Tai
 
 The platform is designed to showcase modern telemedicine capabilities with an engaging user experience that builds trust and encourages user engagement.
 
+The working link for my above project is : https://telemed12.netlify.app/
+
 ---
 
 **Built with ❤️ for modern healthcare delivery**
